@@ -1,11 +1,77 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-  <meta charset="UTF-8">
-  <title>Steve Wang｜IT 資訊顧問</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steve Wang｜IT 資訊顧問</title>
+<meta name="description" content="Steve Wang — 企業 IT 基礎架構、系統規劃、資安與雲端整合，IT/OT 整合與輕量化 IoT 環境監控實作。">
+<style>
+  :root{
+    --bg:#0e1622; --panel:#16233a; --ink:#eef3fa; --muted:#a9bcd4;
+    --accent:#4cc2ff; --accent2:#7ee0c2; --line:rgba(255,255,255,.12);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(76,194,255,.28), transparent 60%),
+      radial-gradient(700px 500px at -10% 110%, rgba(126,224,194,.18), transparent 60%),
+      var(--bg);
+    display:flex; align-items:center; justify-content:center; padding:40px 20px;
+  }
+  main{width:min(880px,100%)}
+  .eyebrow{letter-spacing:.35em; font-size:13px; color:var(--accent2); margin:0 0 14px}
+  h1{font-size:clamp(44px,8vw,76px); line-height:1.05; margin:0 0 14px; font-weight:800}
+  .role{font-size:clamp(18px,3.4vw,24px); color:var(--ink); margin:0 0 10px}
+  .role b{color:var(--accent)}
+  .intro{color:var(--muted); font-size:17px; line-height:1.9; max-width:42em; margin:0 0 34px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:34px}
+  .card{background:rgba(22,35,58,.72); border:1px solid var(--line); border-radius:16px; padding:22px}
+  .card h2{font-size:18px; margin:0 0 10px}
+  .card p{color:var(--muted); line-height:1.8; margin:0; font-size:15px}
+  .links{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:44px}
+  .links a{
+    color:var(--ink); text-decoration:none; border:1px solid var(--line);
+    padding:11px 20px; border-radius:999px; font-size:15px; transition:.2s;
+    background:rgba(255,255,255,.04);
+  }
+  .links a:hover{border-color:var(--accent); color:var(--accent)}
+  footer{color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:18px}
+</style>
 </head>
 <body>
+<main>
+  <p class="eyebrow">TAIPEI · TAIWAN</p>
   <h1>Steve Wang</h1>
-  <p>IT 資訊顧問｜系統規劃・資安・雲端整合</p>
+  <p class="role">IT 資訊顧問｜<b>系統規劃・資安・雲端整合</b></p>
+  <p class="intro">
+    二十餘年企業 IT 實務經驗，專注於基礎架構與跨廠區網路規劃、IT/OT 整合、
+    ERP/MES 平台與資料庫系統；近年投入輕量化 IoT 環境監控與智慧家庭自動化的實作研究，
+    把企業級的可靠性，帶進中小企業與日常生活的每一個角落。
+  </p>
+
+  <section class="grid">
+    <div class="card">
+      <h2>企業 IT 基礎架構</h2>
+      <p>伺服器與虛擬化、跨站點網路架構、NAS 備份與資安防護，從規劃、導入到維運的完整經驗。</p>
+    </div>
+    <div class="card">
+      <h2>IT / OT 整合</h2>
+      <p>產線資料擷取與工業 4.0 實務，串連 ERP/MES 平台與現場設備，讓數據真正流動起來。</p>
+    </div>
+    <div class="card">
+      <h2>IoT 與智慧自動化</h2>
+      <p>ESP32 嵌入式開發、MQTT 與 Home Assistant 整合，自製環境監控與門禁系統，從電路板到雲端儀表板一手完成。</p>
+    </div>
+  </section>
+
+  <nav class="links">
+    <a href="https://github.com/oink3388-IoT" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.youtube.com/@calbluez" target="_blank" rel="noopener">YouTube</a>
+  </nav>
+
+  <footer>© Steve Wang · stevewang1122.com</footer>
+</main>
 </body>
 </html>
